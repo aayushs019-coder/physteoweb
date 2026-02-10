@@ -1,0 +1,4 @@
+1. in the events section, firstly to get high resolution images and tweak them in such a way that they look good on the banner form factor
+2. not too much but if required - match the text colours of the society socials to the other contact socials - green currently
+3. mobile view in the contacts page when the contact is clicked the contacts card pop from the right but this messes the formatting and alighment of the contact names, i need it such that the formatting remains clean wuth right alignment retaied in the column
+4. add in a scanning type effect in the location box, the image gets deblurred each time the line passed over it
